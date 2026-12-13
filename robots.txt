@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jinsu-lee-code.github.io/js-story/sitemap.xml

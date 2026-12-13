@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AION2 비탄의 설원 첫 주차 리뷰 · JS Story</title>
+<meta name="claude:search" content="이진수의 게임 업계 포트폴리오 사이트 JS Story. 모눈종이 위 기록 카드 모양의 허브에서 소개, 성장 기록, 만든 것, 플레이 기록, 분석 노트로 들어간다. 수치마다 기준일 도장이 붙어 있다.">
+<meta name="description" content="AION2 비탄의 설원 첫 주차 리뷰 — 메인오더 · 메인탱커 관점에서 쓴 리뷰. 버그 재현 조건과 판정 문제를 정리하고 우선순위를 나눴습니다.">
+<meta name="author" content="이진수">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="JS Story">
+<meta property="og:title" content="AION2 비탄의 설원 첫 주차 리뷰 · JS Story">
+<meta property="og:description" content="AION2 비탄의 설원 첫 주차 리뷰 — 메인오더 · 메인탱커 관점에서 쓴 리뷰. 버그 재현 조건과 판정 문제를 정리하고 우선순위를 나눴습니다.">
+<meta property="og:url" content="https://jinsu-lee-code.github.io/js-story/a/nexon-maple-kxtsie1c/notes/aion2-sorrowful-snowfield/">
+<meta property="og:image" content="https://jinsu-lee-code.github.io/js-story/assets/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f0e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10151c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+
+</head>
+<body class="apply theme-maple">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="apply-notice">넥슨의 공식 페이지가 아닙니다. 지원자 이진수가 이번 지원을 위해 직접 만든 페이지입니다.</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 9.5A3.5 3.5 0 0 1 6.5 6H13l2.4 3H25.5A3.5 3.5 0 0 1 29 12.5v11a3.5 3.5 0 0 1-3.5 3.5h-19A3.5 3.5 0 0 1 3 23.5z" fill="var(--accent)"/><text x="16" y="23.2" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--card)" font-family="var(--font)">JS</text></svg><span>JS Story</span></a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="../../strength/">강점 소개서</a><a href="../../about/">소개</a><a href="../../story/">성장 기록</a><a href="../../works/">만든 것</a><a href="../../games/">플레이 기록</a><a href="../../notes/" aria-current="page">분석 노트</a></nav>
+    <details class="menu"><summary>메뉴</summary><nav class="nav" aria-label="주요 메뉴(모바일)"><a href="../../strength/">강점 소개서</a><a href="../../about/">소개</a><a href="../../story/">성장 기록</a><a href="../../works/">만든 것</a><a href="../../games/">플레이 기록</a><a href="../../notes/" aria-current="page">분석 노트</a></nav></details>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<a class="back" href="../../notes/">← 분석 노트</a>
+<div class="eyebrow">Review</div>
+<h1>AION2 비탄의 설원 첫 주차 리뷰</h1>
+<p class="lead">성역4(비탄의 설원)를 첫 주차에 클리어한 뒤, 메인오더와 메인탱커(수호성) 관점에서 장점 · 기믹 분석 · 단점 · 개선 제안을 정리했습니다. 아래는 그중 이슈 부분을 요약한 것입니다.</p>
+<span class="stamp">2026-10 작성</span>
+<section class="card case">
+  <span class="tab">ISSUE 01</span>
+  <h2>조작이 막히는 버그 — 재현 조건 추정</h2>
+  <p>온도가 최저치에서 조금 회복했다가 다시 최저치로 들어가길 반복하면 WASD 이동이 막히고 대시 + 방향키로만 움직여집니다. 그러면 스태미나를 관리할 수 없어 재도전으로 이어집니다. 발생 순서와 영향까지 기록했습니다.</p>
+  
+</section>
+<section class="card case">
+  <span class="tab">ISSUE 02</span>
+  <h2>로프 판정 문제</h2>
+  <p>동시에 쓰면 위치가 서로 바뀌고, 연계(1 &gt; 2 &gt; 3)로 쓰면 2의 로프가 무시됩니다. 직선상의 근거리 · 원거리 인원에게 쓰면 근거리만 당겨지고, 대상 위치가 아니라 사용자 바로 앞으로 이동합니다.</p>
+  <p class="result">제안: 사용 범위 장판 표시, &quot;끌리지 않는 판정&quot; 추가.</p>
+</section>
+<section class="card case">
+  <span class="tab">ISSUE 03</span>
+  <h2>겹치는 패턴의 난이도</h2>
+  <p>체력 50~15% 구간에서 개인 장판 + 윈드밀 + 스프링쿨러가 메인탱커에게 겹쳐 오면 온도가 급락하고, 이어지는 반월베기에 즉사합니다. 혼자 힘으로 넘기기 어려운 정도가 다른 패턴보다 지나치게 높다고 판단했습니다.</p>
+  
+</section>
+<section class="card case">
+  <span class="tab">PRIORITY</span>
+  <h2>우선순위를 세 단계로 나눴습니다</h2>
+  <div class="table-wrap"><table>
+<thead><tr><th scope="col">단계</th><th scope="col">범위</th></tr></thead>
+<tbody><tr><th scope="row">즉시 수정</th><td class="num">핫픽스급</td></tr><tr><th scope="row">단기 개선</th><td class="num">다음 패치</td></tr><tr><th scope="row">장기 개선</th><td class="num">시스템 설계</td></tr></tbody>
+</table></div>
+  <p class="result">이슈를 즉시 · 다음 패치 · 장기로 나눠, 무엇부터 고쳐야 플레이어가 덜 막히는지 보이게 했습니다.</p>
+</section>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p><b>JS Story</b> · 넥슨의 공식 페이지가 아닙니다. 지원자 이진수가 이번 지원을 위해 직접 만든 페이지입니다. 색과 구성은 넥슨 게임 홈페이지를 참고했고, 로고 · 캐릭터 · 게임 이미지는 쓰지 않았습니다. 사이트 구현은 Claude와 함께 했고, 구성과 내용 확인은 제가 했습니다.</p>
+      <p>수치마다 붙인 날짜는 그 수치를 확인한 기준일입니다. 게임 이름과 상표는 각 권리자의 것입니다.</p>
+    </div>
+    <div>
+      <p><a href="https://github.com/jinsu-lee-code" target="_blank" rel="noopener">GitHub</a> · <a href="https://ljs-codepractice.itch.io" target="_blank" rel="noopener">itch.io</a></p>
+      <p class="mono">최종 갱신 2026-12-14</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

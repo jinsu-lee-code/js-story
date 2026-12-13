@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Another Earth · JS Story</title>
+<meta name="claude:search" content="이진수의 게임 업계 포트폴리오 사이트 JS Story. 모눈종이 위 기록 카드 모양의 허브에서 소개, 성장 기록, 만든 것, 플레이 기록, 분석 노트로 들어간다. 수치마다 기준일 도장이 붙어 있다.">
+<meta name="description" content="Another Earth — 3D 우주정거장 건설 경영 시뮬레이션. 난이도 체감을 수치로 바꾸고, 외부 피드백으로 범위를 다시 짰습니다.">
+<meta name="author" content="이진수">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="JS Story">
+<meta property="og:title" content="Another Earth · JS Story">
+<meta property="og:description" content="Another Earth — 3D 우주정거장 건설 경영 시뮬레이션. 난이도 체감을 수치로 바꾸고, 외부 피드백으로 범위를 다시 짰습니다.">
+<meta property="og:url" content="https://jinsu-lee-code.github.io/js-story/a/nexon-maple-kxtsie1c/works/another-earth/">
+<meta property="og:image" content="https://jinsu-lee-code.github.io/js-story/assets/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f0e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10151c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+
+</head>
+<body class="apply theme-maple">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="apply-notice">넥슨의 공식 페이지가 아닙니다. 지원자 이진수가 이번 지원을 위해 직접 만든 페이지입니다.</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 9.5A3.5 3.5 0 0 1 6.5 6H13l2.4 3H25.5A3.5 3.5 0 0 1 29 12.5v11a3.5 3.5 0 0 1-3.5 3.5h-19A3.5 3.5 0 0 1 3 23.5z" fill="var(--accent)"/><text x="16" y="23.2" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--card)" font-family="var(--font)">JS</text></svg><span>JS Story</span></a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="../../strength/">강점 소개서</a><a href="../../about/">소개</a><a href="../../story/">성장 기록</a><a href="../../works/" aria-current="page">만든 것</a><a href="../../games/">플레이 기록</a><a href="../../notes/">분석 노트</a></nav>
+    <details class="menu"><summary>메뉴</summary><nav class="nav" aria-label="주요 메뉴(모바일)"><a href="../../strength/">강점 소개서</a><a href="../../about/">소개</a><a href="../../story/">성장 기록</a><a href="../../works/" aria-current="page">만든 것</a><a href="../../games/">플레이 기록</a><a href="../../notes/">분석 노트</a></nav></details>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<a class="back" href="../../works/">← 만든 것</a>
+<div class="eyebrow">01 · 1인 개발 게임</div>
+<h1>Another Earth</h1>
+<p class="lead">3D 우주정거장 건설 경영 시뮬레이션. 난이도 체감을 수치로 바꾸고, 외부 피드백으로 범위를 다시 짰습니다.</p>
+<span class="stamp">2026-11-10 기준</span>
+<dl class="meta"><dt>기간</dt><dd>2026.09.29 – 진행 중</dd><dt>형태</dt><dd>1인 개발 · Unity 6 URP · PC</dd><dt>역할</dt><dd>기획 · 개발 · 아트 · 빌드</dd></dl>
+<p class="ai-note">구현은 Claude Code(와 Unity MCP · Blender MCP)로 했고, 저는 설계 결정과 검수, 일정을 맡았습니다.</p>
+<div class="links"><a class="btn" href="https://ljs-codepractice.itch.io/another-earth" target="_blank" rel="noopener">itch.io 공개 빌드 ↗</a></div>
+<nav class="toc" aria-label="이 작업의 이야기"><a href="#balance">&quot;어렵다는 느낌이 없다&quot;를 숫자로</a><a href="#scope">피드백을 받고 범위를 다시 짰습니다</a><a href="#care">작은 불편을 규칙으로</a><a href="#trace">증상보다 원인까지</a><a href="#ai">AI와 나눈 일</a></nav>
+<section class="card case" id="balance">
+  <h2>&quot;어렵다는 느낌이 없다&quot;를 숫자로</h2>
+  <div class="label">문제</div><p>9/29 기본 시스템을 완성하고 30분을 플레이해 보니 로직은 맞았지만 어렵다는 느낌이 없었습니다. 느낌만으로는 무엇을 얼마나 바꿔야 할지 정할 수 없었습니다.</p>
+  <div class="label">한 일</div><ul><li>목표 곡선을 먼저 정했습니다: 중형 도달 15분, 대형 35~45분, 노멀 게임 오버 10~25%.</li><li>측정 봇 사양을 지정했습니다: 규칙 기반 · 시드 반복 · CSV 리포트, 난이도별 60분 플레이 20회.</li><li>난이도 확장 시스템 10개를 하나씩 넣으며 같은 조건으로 비교했습니다.</li><li>재설계 뒤에는 지루함을 볼 지표로 &quot;가장 긴 공백&quot;을 골라 쟀습니다.</li></ul>
+  <div class="table-wrap"><table>
+<thead><tr><th scope="col"></th><th scope="col">게임 오버</th><th scope="col">대형 도달</th></tr></thead>
+<tbody><tr><th scope="row">조정 전</th><td class="num">0회</td><td class="num">13.3분</td></tr><tr><th scope="row">이지 (20회)</th><td class="num">0 / 20</td><td class="num">13 / 20</td></tr><tr><th scope="row">노멀 (20회)</th><td class="num">4 / 20 (20%)</td><td class="num">11 / 20</td></tr><tr><th scope="row">하드 (20회)</th><td class="num">6 / 20</td><td class="num">7 / 20</td></tr></tbody>
+</table></div>
+  <p class="result">노멀 게임 오버 20%로 목표 범위 안에 들었고, 가장 긴 공백은 37.7분에서 15.3분으로 줄었습니다.</p>
+  <p class="quote">봇은 근거, 판정은 사람.</p>
+</section>
+<section class="card case" id="scope">
+  <h2>피드백을 받고 범위를 다시 짰습니다</h2>
+  <div class="label">문제</div><p>함께 수업을 듣는 현직 인디게임 기획자에게 &quot;확장의 이유가 약하고, 후반이 지루하다&quot;는 피드백을 받았습니다(10/15).</p>
+  <div class="label">한 일</div><ul><li>양보다 완성도: 진화 모듈 목표를 100여 종에서 약 50종으로 줄였습니다(실제 48종).</li><li>한 게임 두 모드: 스토리 캠페인과 엔드리스로 나누고, 브랜치를 따로 두고 공통 기능만 합쳤습니다.</li><li>관문으로 끊어 가기: 캠페인 1~3장을 먼저 끝까지 만들고 4항목으로 판정했습니다. 목표 · 위기가 읽힌다 통과, 위기 대비가 재미있다 통과, 선택 · 이야기에 무게가 있다 보완, 늘어지는 구간이 없다 통과 → 보완 뒤 4장 착수.</li><li>멈출 기준: 등급마다 예상 기간을 적고, 2배를 넘으면 범위를 다시 봅니다.</li></ul>
+  
+  <p class="result">두 모드에 합칠 공통 항목을 49건(10/26)에서 163건(11/10)까지 문서로 관리했습니다. 방향이 틀렸을 때 버리는 양을 줄였습니다.</p>
+  
+</section>
+<section class="card case" id="care">
+  <h2>작은 불편을 규칙으로</h2>
+  <div class="label">문제</div><p>기능이 맞게 돌아가도, 플레이하는 사람이 읽기 어렵거나 불편하면 품질 문제라고 봤습니다.</p>
+  <div class="label">한 일</div><ul><li>열 지도가 색만으로는 구분되지 않는 것을 직접 겪고, 면 단위 표시로 바꾼 뒤 &quot;색은 보조 수단&quot; 원칙을 정했습니다.</li><li>외벽 안쪽의 촘촘한 벌집 무늬가 환공포증을 일으킬 수 있다고 먼저 문제를 제기해, 크게 · 흐리게 바꾸고 모델링 규칙으로 남겼습니다.</li><li>내부 일괄 QA 16개 항목: 무서울 수 있는 생선 눈은 손질된 상품으로, 접객원 없는 번호표의 논리 모순 지적 등.</li></ul>
+  
+  
+  
+</section>
+<section class="card case" id="trace">
+  <h2>증상보다 원인까지</h2>
+  <div class="label">문제</div><p>1인 개발이라 QA도 직접 했습니다. 겉으로 보이는 증상만 고치지 않았습니다.</p>
+  <div class="label">한 일</div><ul><li>카메라를 돌릴 때만 나타나는 번쩍임의 패턴을 짚어 원인 추적을 요청했고, NaN 값을 찾았습니다.</li><li>게임 오버 때 자동 저장이 지워지지 않는 문제를 재현 순서 3단계로 보고했습니다.</li><li>물 재활용기 인접 효과로 물 생산이 1.6에서 0.38/s로 줄어든 것을 직접 계산해 잡았습니다.</li></ul>
+  
+  
+  
+</section>
+<section class="card case" id="ai">
+  <h2>AI와 나눈 일</h2>
+  <div class="label">문제</div><p>코드는 직접 쓰지 않고, 범위 · 합격 기준 · 방향을 직접 정하는 방식으로 개발했습니다. 무엇을 사람이 붙잡아야 하는지 기록으로 남겼습니다.</p>
+  <div class="label">한 일</div><ul><li>한 항목씩 도는 루프: AI 설계 질문 → 제가 고르거나 고쳐 씀 → AI 구현 → 제가 플레이해 승인 또는 반려 → &quot;다음으로&quot;는 제가 선언.</li><li>작업 규칙을 문서로 고정했습니다: 한 번에 하나, 불확실한 설계는 임의로 정하지 말고 질문, 확인 없이 다음 단계 금지.</li><li>결정은 &quot;→ 결정 (날짜)&quot; 형식으로 154줄 남겼습니다.</li></ul>
+  <div class="table-wrap"><table>
+<thead><tr><th scope="col">설계 질문 273개에 대한 선택</th><th scope="col">개수</th><th scope="col">비율</th></tr></thead>
+<tbody><tr><th scope="row">추천 그대로</th><td class="num">209</td><td class="num">76.6%</td></tr><tr><th scope="row">추천 + 직접 추가</th><td class="num">7</td><td class="num">2.6%</td></tr><tr><th scope="row">추천 외 · 직접 입력</th><td class="num">57</td><td class="num">20.9%</td></tr></tbody>
+</table></div>
+  <p class="result">게임 성격을 바꾼 방향 전환 6번(직접 모델 제작, 동물 주민, 완성도 우선, 재설계, 두 모드 합본 등)은 모두 제가 정했습니다. 수치는 2026-10-30까지의 기록 기준입니다.</p>
+  <p class="quote">추천을 받는 비율보다, 받지 않은 순간이 중요하다.</p>
+</section>
+
+<nav class="pager" aria-label="다른 작업">
+  <span></span>
+  <a class="btn" href="../../works/nevrian-glow-farm/">Nevrian Glow Farm →</a>
+</nav>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p><b>JS Story</b> · 넥슨의 공식 페이지가 아닙니다. 지원자 이진수가 이번 지원을 위해 직접 만든 페이지입니다. 색과 구성은 넥슨 게임 홈페이지를 참고했고, 로고 · 캐릭터 · 게임 이미지는 쓰지 않았습니다. 사이트 구현은 Claude와 함께 했고, 구성과 내용 확인은 제가 했습니다.</p>
+      <p>수치마다 붙인 날짜는 그 수치를 확인한 기준일입니다. 게임 이름과 상표는 각 권리자의 것입니다.</p>
+    </div>
+    <div>
+      <p><a href="https://github.com/jinsu-lee-code" target="_blank" rel="noopener">GitHub</a> · <a href="https://ljs-codepractice.itch.io" target="_blank" rel="noopener">itch.io</a></p>
+      <p class="mono">최종 갱신 2026-12-14</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
