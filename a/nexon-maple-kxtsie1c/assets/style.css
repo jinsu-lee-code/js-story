@@ -207,7 +207,7 @@ td.num, .num { font-family: var(--mono); white-space: nowrap; }
 .featured h3 { font-size: 30px; margin-bottom: 8px; }
 .stats { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin-top: 18px; }
 .stat { background: var(--accent-soft); border-radius: 10px; padding: 12px 14px; }
-.stat b { display: block; font-family: var(--mono); font-size: 25px; line-height: 1.2; color: var(--accent-ink); }
+.stat b { display: block; font-family: var(--mono); font-size: clamp(19px, 2.1vw, 25px); white-space: nowrap; line-height: 1.2; color: var(--accent-ink); }
 .stat span { font-size: 14px; color: var(--ink-2); }
 .featured-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 16px; }
 .featured-foot .go { margin-top: 0; }
