@@ -296,10 +296,38 @@ a.work-card:hover .work-img img { transform: scale(1.03); }
 .pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 44px; flex-wrap: wrap; }
 
 /* ── 플레이 기록 ─────────────────────── */
-.worlds { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0 6px; }
-.worlds span { font-size: 14.5px; padding: 3px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); }
-.worlds span.now { border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
-.worlds i { font-style: normal; color: var(--ink-3); }
+.small { font-size: 14px; }
+.gb0 { background: #c2711a; } .gb1 { background: #3b6fb6; } .gb2 { background: #b8487a; } .gb3 { background: #6b4fa8; }
+.gb4 { background: #8a6a3a; } .gb5 { background: #2f8a72; } .gb6 { background: #6b7a86; }
+.genre-overview { margin-top: 26px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px 14px; }
+.genre-total { display: flex; align-items: baseline; gap: 4px; }
+.genre-total b { font-size: 44px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; }
+.genre-total span { font-size: 18px; font-weight: 700; color: var(--ink-2); }
+.genre-bar { display: flex; gap: 3px; height: 12px; margin: 14px 0 12px; border-radius: 999px; overflow: hidden; }
+.genre-bar .gb { display: block; min-width: 6px; }
+.genre-chips { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.genre-chips a { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; font-size: 14.5px; background: var(--paper); }
+.genre-chips a:hover { border-color: var(--ink-3); }
+.genre-chips b { font-size: 14px; color: var(--ink-2); }
+.genre-overview p { margin: 12px 0 0; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.genre h2 { gap: 10px; align-items: center; flex-wrap: wrap; }
+.genre { scroll-margin-top: 80px; }
+.game-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 20px; }
+@media (max-width: 720px) { .game-list { grid-template-columns: minmax(0, 1fr); } }
+.game-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 0; border-bottom: 1px dashed var(--line); }
+.game-list li > div { min-width: 0; }
+.game-list b { display: block; font-size: 16px; }
+.game-list li > div > span { display: block; font-size: 14px; color: var(--ink-2); }
+.game-list .mono { font-size: 13px; color: var(--ink-3); white-space: nowrap; }
+.game-list .st { color: var(--accent-ink); margin-right: 4px; }
+.worlds { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 12px 0 10px; padding: 0; counter-reset: w; }
+.worlds li { position: relative; display: flex; flex-direction: column; padding: 8px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); min-width: 0; }
+.worlds li b { font-size: 15px; }
+.worlds li span { font-size: 13px; color: var(--ink-2); }
+.worlds li.now { border-color: var(--accent); }
+.worlds li.now b { color: var(--accent-ink); }
+.worlds li:not(:last-child)::after { content: '→'; position: absolute; right: -18px; top: 50%; transform: translateY(-50%); color: var(--ink-3); font-size: 13px; }
 
 /* ── 긴 문서(분석 노트 · 지원 문서) ──── */
 .doc { max-width: 46em; margin-top: 18px; }
