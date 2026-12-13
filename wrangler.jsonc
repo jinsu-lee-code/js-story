@@ -1,0 +1,11 @@
+// Cloudflare Workers(정적 사이트) 설정 — public/ 내용을 그대로 내보낸다.
+// 대시보드의 Worker 이름도 반드시 "js-story"여야 빌드가 통과한다.
+{
+  "name": "js-story",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
