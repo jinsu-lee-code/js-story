@@ -3,6 +3,7 @@
 {
   "name": "js-story",
   "compatibility_date": "2026-12-13",
+  "workers_dev": true,
   "assets": {
     "directory": "./",
     "html_handling": "auto-trailing-slash",
