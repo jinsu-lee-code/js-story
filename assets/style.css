@@ -351,6 +351,26 @@ a.work-card:hover .work-img img { transform: scale(1.03); }
 .v.drop { color: #b4443a; }
 .apply-notice { font-size: 13px; text-align: center; padding: 6px 12px; background: var(--ink); color: var(--paper); }
 
+/* 근거 표(지원용 강점 소개서) */
+table.evidence th[scope="row"] { white-space: normal; min-width: 150px; font-family: var(--font); }
+table.evidence .no { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--stamp); color: #fff; font-size: 13px; margin-right: 6px; }
+table.evidence td { font-family: var(--font); white-space: normal; }
+table.evidence .proof { list-style: none; margin: 0; padding: 0; }
+table.evidence .proof li { margin-bottom: 3px; font-size: 14px; color: var(--ink-2); }
+table.evidence .proof b { color: var(--ink); }
+@media (max-width: 640px) {
+  table.evidence thead { display: none; }
+  table.evidence, table.evidence tbody, table.evidence tr, table.evidence th, table.evidence td { display: block; width: 100%; }
+  table.evidence tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+  table.evidence th[scope="row"], table.evidence td { border: 0; padding: 4px 12px; background: none; }
+  table.evidence td:nth-of-type(1)::before { content: "공고와 닿는 점 · "; color: var(--ink-3); font-size: 13px; }
+}
+table.evidence th a { font-weight: 700; text-decoration: none; color: var(--ink); }
+table.evidence th a:hover { color: var(--stamp); }
+table.evidence .arrow { color: var(--stamp); }
+table.evidence .where { display: block; font-size: 13px; font-weight: 400; color: var(--ink-3); margin-top: 4px; }
+.doc a { color: var(--stamp); text-decoration: underline; text-underline-offset: 2px; }
+
 /* ── 바닥 ───────────────────────────── */
 .foot { border-top: 1px solid var(--line); padding: 26px 0 40px; font-size: 14px; color: var(--ink-3); }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
