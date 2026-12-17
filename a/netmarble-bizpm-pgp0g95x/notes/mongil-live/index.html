@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>몬길: STAR DIVE 라이브 개선안 · JS Story</title>
+<meta name="claude:search" content="이진수의 게임 업계 포트폴리오 사이트 JS Story. 모눈종이 위 기록 카드 모양의 허브에서 소개, 성장 기록, 만든 것, 플레이 기록, 분석 노트로 들어간다. 수치마다 기준일 도장이 붙어 있다.">
+<meta name="description" content="앱스토어 리뷰 730건을 AI로 분류하고 원문으로 검수해 세운 지표 가설과 이벤트 · 업데이트 개선안 (공개 자료 기반 가설)">
+<meta name="author" content="이진수">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="JS Story">
+<meta property="og:title" content="몬길: STAR DIVE 라이브 개선안 · JS Story">
+<meta property="og:description" content="앱스토어 리뷰 730건을 AI로 분류하고 원문으로 검수해 세운 지표 가설과 이벤트 · 업데이트 개선안 (공개 자료 기반 가설)">
+<meta property="og:url" content="https://js-story.jinsulee.workers.dev/a/netmarble-bizpm-pgp0g95x/notes/mongil-live/">
+<meta property="og:image" content="https://js-story.jinsulee.workers.dev/assets/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f0e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10151c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+
+</head>
+<body class="apply theme-mongil">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="apply-notice">넷마블의 공식 페이지가 아닙니다. 지원자 이진수가 이번 지원을 위해 직접 만든 페이지입니다.</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 9.5A3.5 3.5 0 0 1 6.5 6H13l2.4 3H25.5A3.5 3.5 0 0 1 29 12.5v11a3.5 3.5 0 0 1-3.5 3.5h-19A3.5 3.5 0 0 1 3 23.5z" fill="var(--accent)"/><text x="16" y="23.2" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--card)" font-family="var(--font)">JS</text></svg><span>JS Story</span></a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="../../notes/mongil-live/" aria-current="page">몬길 개선안</a><a href="../../about/">소개</a><a href="../../story/">성장 기록</a><a href="../../works/">만든 것</a><a href="../../games/">플레이 기록</a><a href="../../notes/" aria-current="page">분석 노트</a></nav>
+    <a class="apply-cta" href="../../notes/mongil-live/">개선안 보기</a>
+    <details class="menu"><summary>메뉴</summary><nav class="nav" aria-label="주요 메뉴(모바일)"><a href="../../notes/mongil-live/" aria-current="page">몬길 개선안</a><a href="../../about/">소개</a><a href="../../story/">성장 기록</a><a href="../../works/">만든 것</a><a href="../../games/">플레이 기록</a><a href="../../notes/" aria-current="page">분석 노트</a></nav></details>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<a class="back" href="../../notes/">← 분석 노트</a>
+<div class="eyebrow">Live Service · 이번 지원을 위해 직접 제작</div>
+<h1>몬길: STAR DIVE 라이브 개선안</h1>
+<p class="lead">과제는 출시 초 관심을 잔류로 잇는 것이고, 가장 먼저 확인할 것은 몬스터링 이해 부족이 초반 이탈로 이어지는지입니다.</p>
+<span class="stamp">2026-12-17 작성</span>
+<div class="ng-disclaimer">문제 정의는 <b>공개 자료 기반 가설</b>입니다. 넷마블 내부 지표는 보지 못했습니다. 직접 플레이는 하지 못해, 현재 상태는 공식 업데이트 기사와 공략 사이트로 확인했습니다.</div>
+<nav class="toc" aria-label="문서 목차"><a href="#s1">1. 문제 정의</a><a href="#s2">2. AI가 한 일</a><a href="#s3">3. 내가 판단한 일</a><a href="#s4">4. 가설</a><a href="#s5">5. 개선안</a><a href="#limits">한계</a><a href="#sources">출처</a></nav>
+<div class="doc">
+<section class="doc-sec" id="s1">
+<h2>1. 문제 정의 (공개 자료 기반 가설)</h2>
+<p>출시 초 순위가 잔류로 이어지지 않은 것이 과제라고 봤습니다.</p>
+<ul>
+  <li>출시 5일 만에 구글 플레이 매출 5위 → 1.5개월 시점 71위 → 6월 초 50위권 <a href="#src-1">[1]</a></li>
+  <li>운영진이 밝힌 초반 이탈 이유: 취향 불일치, 몬스터링 수집 · 육성이 어려움, 성장 콘텐츠가 많아 "무엇을 해야 할지 모르겠다"는 피드백 <a href="#src-3">[3]</a></li>
+  <li>이후 대응: 파견 추가(7/8), 길라잡이 개편, 1.4 자동 육성 · 빠른 전투(9/30), 1.5 시즌제 명예 랭킹 · 친구 시스템 개편(11/11) <a href="#src-4">[4]</a> <a href="#src-6">[6]</a></li>
+  <li>회사 차원: 2026년 3분기 매출은 전년 대비 8.8% 줄었고, 해외 매출 비중이 75%입니다. 라이브 게임의 수명과 시장별 운영이 중요합니다 <a href="#src-7">[7]</a></li>
+</ul>
+</section>
+
+<section class="doc-sec" id="s2">
+<h2>2. AI가 한 일 — 리뷰 730건 분류</h2>
+<p>App Store 공개 리뷰 730건(한국 340 · 미국 186 · 일본 204, 2026-04-13 ~ 12-06)을 Claude로 읽고 12개 범주의 코드북을 만든 뒤, 한 · 영 · 일 키워드 규칙으로 전체를 자동 분류했습니다. 잘못 걸리는 규칙은 표본을 읽고 두 번 고쳤습니다.</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">시장</th><th scope="col">가장 많은 불만</th><th scope="col">눈에 띄는 점</th></tr></thead>
+<tbody><tr><th scope="row">한국</th><td>원작 기대 불일치 15% · 안정성 15% · 편의(오토 · 스킵 · 조작) 9%</td><td>5/15 이후 '할 게 없음' 1% → 16%</td></tr><tr><th scope="row">일본</th><td>안정성 19% · 편의 13% · 가챠 부담 8%</td><td>5/15 이후 가챠 부담 5% → 16%</td></tr><tr><th scope="row">미국</th><td>안정성 13%</td><td>칭찬(캐릭터 · 연출 · 성우) 20%로 가장 높음</td></tr></tbody>
+</table></div>
+<p class="note">비율은 해당 시장 리뷰 중 언급 비율입니다. 아래 검수에서 자동 분류 정확도가 60%로 나와, 경향으로만 봅니다.</p>
+</section>
+
+<section class="doc-sec" id="s3">
+<h2>3. 내가 판단한 일</h2>
+<p><b>AI 분류를 원문으로 검수했습니다.</b> 표본 40건을 원문과 대조하니 태그가 그대로 맞은 건 24건(60%), 일부만 맞은 건 9건이었습니다.</p>
+<ul>
+  <li>AI는 칭찬 속 단어를 불만으로 읽었습니다("60fps로 안정적" → 안정성 불만, "옛날과 달리 픽뚫이 없어 좋다" → 원작 불만).</li>
+  <li>한 리뷰에 불만이 여러 개면 과금 불만을 자주 놓쳤습니다.</li>
+  <li>AI가 못 본 범주 4개를 찾았습니다: 원작 향수(긍정), UI · 알림 과다, 사전예약 · 보상 지급, 기기 지원.</li>
+  <li>처음에는 저도 발췌만 보고 판정했는데 9건이 원문에서 달라졌습니다. 그래서 판정 기준을 '원문 확인'으로 바꿨습니다.</li>
+</ul>
+<p><b>리뷰가 말한 문제가 지금도 남아 있는지 공개 자료로 확인했습니다</b> (2026-12-17 기준).</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">리뷰가 말한 문제</th><th scope="col">지금 상태</th><th scope="col">출처</th></tr></thead>
+<tbody><tr><th scope="row">오토 · 스킵이 없어 반복이 힘듦</th><td>던전 · 토벌은 한 번 깨면 재화 없이 스킵 가능. 1.4에서 자동 육성, 속성의 성역 빠른 전투 추가. 리뷰 속 이 불만도 5/15 이후 11% → 1%</td><td>gamewith(7/8 갱신) [8], Inven Global(9/22) [4]</td></tr><tr><th scope="row">몬스터링이 어려움</th><td>공략들이 여전히 &quot;부 옵션이 많고 합성이 복잡해 핵심 재화를 낭비하는 사례가 있다&quot;고 설명. 1.4 즐겨찾기 외에 합성을 쉽게 만든 변화는 찾지 못함</td><td>다음 뉴스(4/21) [9], games.gg(6월) [10]</td></tr><tr><th scope="row">스토리를 다 깨면 할 게 없음</th><td>업데이트는 6주 주기가 목표. 12/2 신규 5성과 이벤트 스토리(픽업 3주). 1.6에 연말 · 신년 스토리, 에필로그, 호감도 예고</td><td>games.gg [10], Inven Global(12/2) [5], 게임메카(9/9) [2]</td></tr><tr><th scope="row">(개선안 2의 전제) 친구 열쇠</th><td>친구끼리 하루 1개씩 주고받고 최대 20명에게 받음. 열쇠 12분에 1개 회복, 최대 100개, 던전 1회 10개. 7월 기준이라 1.5 개편 뒤 바뀌었을 수 있음</td><td>gamewith(7/8 갱신) [8]</td></tr></tbody>
+</table></div>
+<p><b>그래서 우선순위를 몬스터링 이해 &gt; 업데이트 공백 &gt; 시장별 차이 &gt; 반복 편의 순으로 정했습니다.</b> 반복 편의는 이미 개선됐고, 몬스터링 이해는 지금도 공략들이 어렵다고 설명하기 때문입니다.</p>
+</section>
+
+<section class="doc-sec" id="s4">
+<h2>4. 지표로 확인할 가설</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">순위</th><th scope="col">가설</th><th scope="col">확인할 지표</th><th scope="col">이렇게 나오면 맞다</th></tr></thead>
+<tbody><tr><th scope="row">1</th><td>몬스터링 이해 부족이 초반(D1 ~ D7) 이탈로 이어진다</td><td>길라잡이 단계별 완료율, 첫 몬스터링 합성 도달률, 합성 경험 유무별 D7 잔존율</td><td>합성을 해 보지 않은 그룹의 D7 잔존율이 뚜렷이 낮다</td></tr><tr><th scope="row">2</th><td>최신 스토리를 다 깬 뒤, 다음 업데이트 전까지 활동이 줄어든다</td><td>최신화 클리어 후 N일 접속 빈도, 업데이트 주기별 DAU 흐름, 열쇠 소진 뒤 세션 길이</td><td>클리어 유저의 접속 빈도가 다음 업데이트 전까지 계속 떨어진다</td></tr><tr><th scope="row">3</th><td>일본은 안정성, 한국은 원작 기대 불일치가 저평점의 주원인이다</td><td>국가 · 기기별 크래시율과 이탈, 국가별 저평점 리뷰 범주</td><td>일본 크래시 상위 기기 유저의 잔존율이 낮다</td></tr><tr><th scope="row">4</th><td>반복 콘텐츠를 손으로 계속 하는 피로가 크다 (이미 개선된 것으로 보임)</td><td>스킵 사용률, 던전 · 토벌 일일 참여 횟수, 반복 중 이탈 지점</td><td>스킵이 열린 뒤에도 반복을 중간에 그만두는 비율이 높다</td></tr></tbody>
+</table></div>
+</section>
+
+<section class="doc-sec" id="s5">
+<h2>5. 이벤트 · 업데이트 개선안</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">순위</th><th scope="col">개선안</th><th scope="col">보는 지표</th></tr></thead>
+<tbody><tr><th scope="row">1</th><td>&quot;첫 합성까지&quot; 미션 이벤트 — 신규 유저에게 7일 안에 몬스터링 획득 → 장착 → 합성 1회를 미션으로 묶고, 단계마다 추천 장착 버튼을 띄움</td><td>합성 도달률, D7 잔존율(이벤트 전후 신규 그룹 비교)</td></tr><tr><th scope="row">2</th><td>업데이트 공백기 2주 '친구 열쇠 주간' — 이미 있는 친구 열쇠 주고받기를 공백기에만 2배로 하고 1.5의 친구 랭킹과 묶어, 스토리를 다 깬 유저에게 매일 들어올 이유를 줌</td><td>공백기 DAU 하락 폭, 친구 수, 복귀 유저 수</td></tr><tr><th scope="row">3</th><td>일본: 크래시 상위 기기 대응 공지 + 보상 / 한국: 원작 캐릭터 이야기 이벤트 — 원작 향수는 칭찬으로도 나오므로(검수에서 찾은 범주) 이를 살림</td><td>국가별 크래시율, 국가별 1 ~ 2점 리뷰 비율</td></tr><tr><th scope="row">4</th><td>이미 반영됨 → 새 개선안 없음. 스킵 · 자동 육성 · 빠른 전투의 효과만 확인</td><td>스킵 사용률, 편의 불만 리뷰 비중(11% → 1%가 유지되는지)</td></tr></tbody>
+</table></div>
+</section>
+
+<section class="doc-sec" id="limits">
+<h2>한계</h2>
+<ul>
+  <li>내부 지표 없이 공개 자료만으로 세운 가설이며, 실제 지표로 확인하는 것이 다음 단계입니다.</li>
+  <li>리뷰는 App Store만 봤고(구글 플레이 · PC 제외), 국가별 최근 리뷰 최대 10쪽입니다. 리뷰는 불만 쪽으로 기울어 있습니다.</li>
+  <li>5월 중순 이후 표본이 작습니다(한국 69건, 일본 51건).</li>
+  <li>직접 플레이는 하지 못했습니다. "첫 합성까지 걸리는 시간"처럼 직접 해 봐야 아는 것은 적지 않았습니다.</li>
+</ul>
+</section>
+
+<section class="doc-sec" id="sources"><h2>출처</h2>
+<ol class="sources"><li id="src-1"><a href="https://www.gamemeca.com/en/mv.php?gid=1776120" target="_blank" rel="noopener">게임메카 — 서브컬처 신작 성적표 (2026-06)</a></li><li id="src-2"><a href="https://www.gamemeca.com/en/mv.php?gid=1780238" target="_blank" rel="noopener">게임메카 — 비비안 업데이트 · 1.6까지 로드맵 (2026-09-09)</a></li><li id="src-3"><a href="https://www.inven.co.kr/webzine/news/?news=321818" target="_blank" rel="noopener">인벤 — 몬길: STAR DIVE 반주년 인터뷰 (2026-10-09)</a></li><li id="src-4"><a href="https://www.invenglobal.com/articles/26390/over-150-summons-and-major-balance-rework-monster-taming-star-dive-half-anniversary-live-stream" target="_blank" rel="noopener">Inven Global — 반주년 개발자 라이브 (2026-09-22)</a></li><li id="src-5"><a href="https://www.invenglobal.com/articles/29416/mongil-star-dive-adds-five-star-lightning-support-rue-and-a-new-story-event" target="_blank" rel="noopener">Inven Global — 루 업데이트 (2026-12-02)</a></li><li id="src-6"><a href="https://www.wikitree.co.kr/articles/1174049" target="_blank" rel="noopener">위키트리 — 1.5 업데이트 (2026-11)</a></li><li id="src-7"><a href="https://www.ddaily.co.kr/page/view/2026110518064568678" target="_blank" rel="noopener">디지털데일리 — 넷마블 2026년 3분기 컨퍼런스콜 (2026-11-05)</a></li><li id="src-8"><a href="https://gamewith.jp/stardive/551846" target="_blank" rel="noopener">gamewith — 매일 할 일 (2026-07-08 갱신)</a></li><li id="src-9"><a href="https://v.daum.net/v/20260421190612102" target="_blank" rel="noopener">다음 뉴스 — 몬스터링 가이드 (2026-04-21)</a></li><li id="src-10"><a href="https://games.gg/ko/mongil-star-dive/guides/%EB%AA%BD%EA%B8%B8-%EC%8A%A4%ED%83%80-%EB%8B%A4%EC%9D%B4%EB%B8%8C-f2p-%EA%B0%80%EC%9D%B4%EB%93%9C/" target="_blank" rel="noopener">games.gg — F2P 가이드 (2026-06)</a></li><li id="src-11"><a href="https://apps.apple.com/app/id6483252725" target="_blank" rel="noopener">Apple App Store 공개 리뷰 (2026-12-14 수집, 12-17 원문 재확인)</a></li></ol></section>
+</div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p><b>JS Story</b> · 넷마블의 공식 페이지가 아닙니다. 지원자 이진수가 이번 지원을 위해 직접 만든 페이지입니다. 색과 구성은 넷마블 게임 홈페이지를 참고했고, 로고 · 캐릭터 · 게임 이미지는 쓰지 않았습니다. 첫 화면 배경 그림은 이 페이지를 위해 새로 그렸고, 작업물 화면 배경은 지원자의 게임 Another Earth 화면입니다. 사이트 구현은 Claude와 함께 했고, 구성과 내용 확인은 제가 했습니다.</p>
+      <p>수치마다 붙인 날짜는 그 수치를 확인한 기준일입니다. 게임 이름과 상표는 각 권리자의 것입니다.</p>
+    </div>
+    <div>
+      <p><a href="https://github.com/jinsu-lee-code" target="_blank" rel="noopener">GitHub</a> · <a href="https://ljs-codepractice.itch.io" target="_blank" rel="noopener">itch.io</a></p>
+      <p class="mono">최종 갱신 2026-12-17</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

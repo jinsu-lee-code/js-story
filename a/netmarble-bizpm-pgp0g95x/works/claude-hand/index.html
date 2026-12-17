@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>claude-hand · JS Story</title>
+<meta name="claude:search" content="이진수의 게임 업계 포트폴리오 사이트 JS Story. 모눈종이 위 기록 카드 모양의 허브에서 소개, 성장 기록, 만든 것, 플레이 기록, 분석 노트로 들어간다. 수치마다 기준일 도장이 붙어 있다.">
+<meta name="description" content="claude-hand — Unity · Blender 창마다 전담 AI 세션을 붙이는 작업 도구. 창이 뒤로 가면 AI 작업이 멈추는 불편에서 시작했습니다.">
+<meta name="author" content="이진수">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="JS Story">
+<meta property="og:title" content="claude-hand · JS Story">
+<meta property="og:description" content="claude-hand — Unity · Blender 창마다 전담 AI 세션을 붙이는 작업 도구. 창이 뒤로 가면 AI 작업이 멈추는 불편에서 시작했습니다.">
+<meta property="og:url" content="https://js-story.jinsulee.workers.dev/a/netmarble-bizpm-pgp0g95x/works/claude-hand/">
+<meta property="og:image" content="https://js-story.jinsulee.workers.dev/assets/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f0e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10151c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+
+</head>
+<body class="apply theme-mongil">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="apply-notice">넷마블의 공식 페이지가 아닙니다. 지원자 이진수가 이번 지원을 위해 직접 만든 페이지입니다.</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 9.5A3.5 3.5 0 0 1 6.5 6H13l2.4 3H25.5A3.5 3.5 0 0 1 29 12.5v11a3.5 3.5 0 0 1-3.5 3.5h-19A3.5 3.5 0 0 1 3 23.5z" fill="var(--accent)"/><text x="16" y="23.2" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--card)" font-family="var(--font)">JS</text></svg><span>JS Story</span></a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="../../notes/mongil-live/">몬길 개선안</a><a href="../../about/">소개</a><a href="../../story/">성장 기록</a><a href="../../works/" aria-current="page">만든 것</a><a href="../../games/">플레이 기록</a><a href="../../notes/">분석 노트</a></nav>
+    <a class="apply-cta" href="../../notes/mongil-live/">개선안 보기</a>
+    <details class="menu"><summary>메뉴</summary><nav class="nav" aria-label="주요 메뉴(모바일)"><a href="../../notes/mongil-live/">몬길 개선안</a><a href="../../about/">소개</a><a href="../../story/">성장 기록</a><a href="../../works/" aria-current="page">만든 것</a><a href="../../games/">플레이 기록</a><a href="../../notes/">분석 노트</a></nav></details>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<a class="back" href="../../works/">← 만든 것</a>
+<div class="eyebrow">04 · 작업 도구 · 개인</div>
+<h1>claude-hand</h1>
+<p class="lead">Unity · Blender 창마다 전담 AI 세션을 붙이는 작업 도구. 창이 뒤로 가면 AI 작업이 멈추는 불편에서 시작했습니다.</p>
+<span class="stamp">2026-11-11 기준</span>
+
+<dl class="meta"><dt>기간</dt><dd>2026.11.08 – 진행 중</dd><dt>형태</dt><dd>개인 프로젝트 · v0.9.0 · MIT 공개</dd><dt>구성</dt><dd>Python · C# 약 13,600줄, Unity 도구 9개</dd></dl>
+<p class="ai-note">구현은 Claude Code로 했고, 저는 목표와 설계 결정, 검증 순서와 판정을 맡았습니다.</p>
+<div class="links"><a class="btn" href="https://github.com/jinsu-lee-code/claude-hand" target="_blank" rel="noopener">GitHub 저장소 ↗</a></div>
+
+<section class="card case" id="problem">
+  <h2>창 하나에 묶이는 문제</h2>
+  <div class="label">문제</div><p>Unity용 MCP는 Unity 창이 뒤로 가면 명령 처리가 늦어지거나 멈췄습니다. 앞에 뜬 창 하나만 다룰 수 있어, 여러 프로젝트나 Blender와 Unity를 오가는 작업은 사람이 창을 바꿔 가며 이어 줘야 했습니다.</p>
+  <div class="label">한 일</div><ul><li>서버를 새로 만들지 않고, 기존 Unity MCP · Blender MCP · Claude Code를 조합하기로 했습니다.</li><li>하위 세션마다 전용 서버를 붙여 명령이 섞이지 않게 했습니다.</li><li>프로젝트 사이 이동은 세션 대화가 아니라 파일과 목록으로 넘기게 했습니다.</li><li>감독 세션은 Unity · Blender를 직접 만지지 않게 했습니다. 결정 7개와 이유를 설계 문서에 남겼습니다.</li></ul>
+  <div class="table-wrap"><table>
+<thead><tr><th scope="col">검증</th><th scope="col">결과</th></tr></thead>
+<tbody><tr><th scope="row">자동 테스트</th><td class="num">250개 (Windows · Ubuntu, Python 3.10 · 3.13)</td></tr><tr><th scope="row">실제 환경</th><td class="num">Unity 6.3 · Blender 5.2에서 12~21단계 확인 기록</td></tr><tr><th scope="row">커밋</th><td class="num">44개 (11/08 ~ 11/11)</td></tr></tbody>
+</table></div>
+  <p class="result">한계도 함께 적었습니다: macOS · Linux는 자동 테스트만 했고, 채팅 채널은 리서치 프리뷰 기능이라 켤 때마다 확인이 필요합니다.</p>
+  
+</section>
+
+<nav class="pager" aria-label="다른 작업">
+  <a class="btn" href="../../works/five-rivers/">← 다섯개의강</a>
+  <a class="btn" href="../../works/navi/">NAVI →</a>
+</nav>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p><b>JS Story</b> · 넷마블의 공식 페이지가 아닙니다. 지원자 이진수가 이번 지원을 위해 직접 만든 페이지입니다. 색과 구성은 넷마블 게임 홈페이지를 참고했고, 로고 · 캐릭터 · 게임 이미지는 쓰지 않았습니다. 첫 화면 배경 그림은 이 페이지를 위해 새로 그렸고, 작업물 화면 배경은 지원자의 게임 Another Earth 화면입니다. 사이트 구현은 Claude와 함께 했고, 구성과 내용 확인은 제가 했습니다.</p>
+      <p>수치마다 붙인 날짜는 그 수치를 확인한 기준일입니다. 게임 이름과 상표는 각 권리자의 것입니다.</p>
+    </div>
+    <div>
+      <p><a href="https://github.com/jinsu-lee-code" target="_blank" rel="noopener">GitHub</a> · <a href="https://ljs-codepractice.itch.io" target="_blank" rel="noopener">itch.io</a></p>
+      <p class="mono">최종 갱신 2026-12-17</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
